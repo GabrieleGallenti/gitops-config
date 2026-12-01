@@ -6,6 +6,7 @@ resources:
   - namespace.yaml
   - ../../base/api
   - netpol.yaml
+  - canary.yaml
 patches:
   - target:
       kind: HelmRelease
