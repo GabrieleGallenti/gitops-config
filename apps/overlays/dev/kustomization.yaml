@@ -13,4 +13,11 @@ patches:
     patch: |
       - op: add
         path: /spec/values/replicaCount
+        value: 2
+  - target:
+      kind: HelmRelease
+      name: api
+    patch: |
+      - op: add
+        path: /spec/values/image/tag
         value: "cb2786433e722056cb3aa5944a2fe7770b38cc17" # image-tag

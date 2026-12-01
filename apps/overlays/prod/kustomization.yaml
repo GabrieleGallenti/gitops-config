@@ -4,6 +4,7 @@ kind: Kustomization
 namespace: prod
 resources:
   - ../../base/api
+  - netpol.yaml
 patches:
   - target:
       kind: HelmRelease
@@ -11,4 +12,11 @@ patches:
     patch: |
       - op: add
         path: /spec/values/replicaCount
+        value: 3
+  - target:
+      kind: HelmRelease
+      name: api
+    patch: |
+      - op: add
+        path: /spec/values/image/tag
         value: "cd419e375331f5747b2c7d433f6d97709f91cf75" # image-tag
