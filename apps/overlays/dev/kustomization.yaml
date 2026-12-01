@@ -13,4 +13,4 @@ patches:
     patch: |
       - op: add
         path: /spec/values/replicaCount
-        value: "${{ github.sha }}" # image-tag
+        value: "cb2786433e722056cb3aa5944a2fe7770b38cc17" # image-tag
