@@ -37,4 +37,4 @@ spec:
         url: http://flagger-loadtester.test/
         timeout: 5s
         metadata:
-          cmd: "hey -z 2m -q 10 -c 2 -H 'Host: prod.localtest.me' http://ingress-nginx-controller.ingress-nginx/work"
+          cmd: "hey -z 2m -q 10 -c 2 -host prod.localtest.me http://ingress-nginx-controller.ingress-nginx/work"
