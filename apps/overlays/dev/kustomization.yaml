@@ -20,4 +20,4 @@ patches:
     patch: |
       - op: add
         path: /spec/values/image/tag
-        value: "8318f19cbc4f5b533b1713645af0eb130a5dc38a" # image-tag
+        value: "871ccd85f2fb29bfb2a5eadc4d8aa8f4f9048fe2" # image-tag
