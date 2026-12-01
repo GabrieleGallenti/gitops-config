@@ -28,3 +28,13 @@ patches:
       - op: add
         path: /spec/values/dbSecret
         value: ""
+  - target:
+      kind: HelmRelease
+      name: api
+    patch: |
+      - op: add
+        path: /spec/values/ingress
+        value:
+          enabled: true
+          className: nginx
+          host: prod.localtest.me
