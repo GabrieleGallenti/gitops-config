@@ -8,6 +8,12 @@ spec:
   releaseName: api
   install:
     createNamespace: true
+  test:
+    enable: true
+  upgrade:
+    remediation:
+      retries: 2
+      remediateLastFailure: true
   chart:
     spec:
       chart: ./charts/api
@@ -19,4 +25,3 @@ spec:
     dbSecret: db
     image:
       repository: ghcr.io/gabrielegallenti/lab01-app
-      tag: "cd419e375331f5747b2c7d433f6d97709f91cf75"

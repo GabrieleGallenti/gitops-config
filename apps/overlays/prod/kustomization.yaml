@@ -11,4 +11,4 @@ patches:
     patch: |
       - op: add
         path: /spec/values/replicaCount
-        value: 3
+        value: "cd419e375331f5747b2c7d433f6d97709f91cf75" # image-tag
