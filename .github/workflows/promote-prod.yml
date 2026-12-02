@@ -6,11 +6,13 @@ on:
         description: "SHA dell'immagine da portare in prod"
         required: true
 permissions:
-  contents: write
-  pull-requests: write
+  contents: read
 jobs:
   promote:
     runs-on: ubuntu-latest
+    permissions:
+      contents: write
+      pull-requests: write
     steps:
       - uses: actions/checkout@v4
       - run: |

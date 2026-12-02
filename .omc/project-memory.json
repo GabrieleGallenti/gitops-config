@@ -1,0 +1,86 @@
+{
+  "version": "1.0.0",
+  "lastScanned": 1796136239434,
+  "projectRoot": "C:\\Users\\gabry\\Desktop\\FORMAZIONE CEDACRI\\devops-lab\\gitops-config",
+  "techStack": {
+    "languages": [],
+    "frameworks": [],
+    "packageManager": null,
+    "runtime": null
+  },
+  "build": {
+    "buildCommand": null,
+    "testCommand": null,
+    "lintCommand": null,
+    "devCommand": null,
+    "scripts": {}
+  },
+  "conventions": {
+    "namingStyle": null,
+    "importStyle": null,
+    "testPattern": null,
+    "fileOrganization": null
+  },
+  "structure": {
+    "isMonorepo": false,
+    "workspaces": [],
+    "mainDirectories": [],
+    "gitBranches": null
+  },
+  "customNotes": [],
+  "directoryMap": {
+    "apps": {
+      "path": "apps",
+      "purpose": null,
+      "fileCount": 0,
+      "lastAccessed": 1796136239368,
+      "keyFiles": []
+    },
+    "charts": {
+      "path": "charts",
+      "purpose": null,
+      "fileCount": 0,
+      "lastAccessed": 1796136239370,
+      "keyFiles": []
+    },
+    "clusters": {
+      "path": "clusters",
+      "purpose": null,
+      "fileCount": 0,
+      "lastAccessed": 1796136239370,
+      "keyFiles": []
+    },
+    "infrastructure": {
+      "path": "infrastructure",
+      "purpose": null,
+      "fileCount": 0,
+      "lastAccessed": 1796136239371,
+      "keyFiles": []
+    },
+    "charts\\api": {
+      "path": "charts\\api",
+      "purpose": "API routes",
+      "fileCount": 2,
+      "lastAccessed": 1796136239372,
+      "keyFiles": [
+        "Chart.yaml",
+        "values.yaml"
+      ]
+    }
+  },
+  "hotPaths": [
+    {
+      "path": "charts/api/templates/tests/test-health.yaml",
+      "accessCount": 2,
+      "lastAccessed": 1796205296340,
+      "type": "file"
+    },
+    {
+      "path": "",
+      "accessCount": 1,
+      "lastAccessed": 1796205290874,
+      "type": "directory"
+    }
+  ],
+  "userDirectives": []
+}
