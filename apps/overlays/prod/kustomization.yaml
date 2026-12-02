@@ -29,7 +29,7 @@ patches:
     patch: |
       - op: add
         path: /spec/values/image/tag
-        value: "0524745a7cc7b8e4f090bd5c8275777cf8eb87e9" # image-tag
+        value: "d85b11dbde96ef330067cbc05d3d240e516a0c86" # image-tag
   - target:
       kind: HelmRelease
       name: api
